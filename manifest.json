@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "知乎标签栏清理",
+  "description": "移除知乎标签栏标题中的私信/消息数量前缀，如(6 封私信 / 2 条消息)、(99+ 封私信)等",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.zhihu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
